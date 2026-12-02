@@ -7,12 +7,12 @@
   0},
  {<<"erlcloud">>,
   {git,"https://github.com/chef/erlcloud",
-       {branch,"CHEF-37251/lbaker"}},
+       {branch,"CHEF-11677/CHEF-12498/lbaker"}},
   0},
  {<<"jsx">>,{pkg,<<"jsx">>,<<"2.11.0">>},1},
  {<<"lhttpc">>,
   {git,"https://github.com/chef/lhttpc",
-       {ref,"b5a14dc5ec9b778bca54de66a6cff32db98a43d4"}},
+       {ref,"68e0f6c15701a2af11c49cb5e5cee885d0fed1cb"}},
   1}]}.
 [
 {pkg_hash,[
